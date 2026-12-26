@@ -169,9 +169,9 @@ memasang perangkat lunak sistem dari sumber flake lain.
 
 ## Memasang Perangkat Lunak Sistem dari Sumber Flake Lain {#install-system-packages-from-other-flakes}
 
-Kebutuhan paling umum dalam mengelola sistem adalah memasang perangkat lunak. Di bagian
-sebelumnya, kita sudah melihat cara memasang paket dari repositori resmi nixpkgs dengan
-`environment.systemPackages`. Semua paket tersebut berasal dari repositori resmi nixpkgs.
+Kebutuhan paling umum dalam mengelola sistem adalah memasang perangkat lunak. Seperti
+ditunjukkan dalam [Mengaktifkan NixOS dengan Flakes](./nixos-with-flakes-enabled.md),
+paket dari repositori resmi nixpkgs bisa dipasang dengan `environment.systemPackages`.
 
 Sekarang, kita akan belajar memasang paket perangkat lunak dari sumber flake lain. Ini
 jauh lebih leluasa daripada langsung memasang dari nixpkgs. Penggunaan utamanya adalah
@@ -209,7 +209,7 @@ Pertama, tambahkan sumber data input helix ke `flake.nix`:
 
 Selanjutnya, kamu bisa merujuk sumber data input flake ini dalam `configuration.nix`:
 
-```nix{1,10}
+```nix{1,9}
 { config, pkgs, inputs, ... }:
 {
   # ...

@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "5b36e479d21b57e80d248cfca92e30b3b71b570c",
+  "sourceCommit": "d15250a1fbe298087fd73eb748afc28773201d04",
   "pairedContent": {
     "summary": {
       "total": 45,
@@ -15,9 +15,9 @@
       "headings": 170,
       "reading": {
         "method": "Markdown paragraphs including lists and quotations; excludes tables and code fences; Intl.Segmenter id sentences; whitespace-delimited words",
-        "sentences": 1628,
-        "sentencesAtMost25Words": 1600,
-        "shortSentencePercent": 98.28009828009829,
+        "sentences": 1627,
+        "sentencesAtMost25Words": 1599,
+        "shortSentencePercent": 98.27904118008605,
         "paragraphs": 943,
         "paragraphsAtMost120Words": 943,
         "shortParagraphPercent": 100
@@ -428,8 +428,8 @@
       },
       {
         "path": "nixos-with-flakes/nixos-flake-and-module-system.md",
-        "sourceSha256": "2329e59f98afe46264485996026dc32a4d7ed3e255b44ea2d7a8d321ea8671bc",
-        "translationSha256": "81aa9db5144801a5d973734e2b75aa7ed160747c5fc1e4a664660d2d02fdeedd",
+        "sourceSha256": "bd0c33c1101be77fe43cf254197e027d29a81ad8a9a35f90497dd61eb11f7271",
+        "translationSha256": "fb5ce2d99dcccb3017d4102801be5495b80084c3c0b66b3a17da3210e16c4474",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -488,8 +488,8 @@
       },
       {
         "path": "nixos-with-flakes/start-using-home-manager.md",
-        "sourceSha256": "8837591ab2428bc49ab2aacb46290c72c5fc4124dcb8847af7250e531e0cb31b",
-        "translationSha256": "be3432861a1ad709a251c10c595d27a6c18c973d9227d0de112a9eed8ce51ecd",
+        "sourceSha256": "7fe90a9e6b10952e00098bcb21bd3939a32d1a80194ddf8113f6de9a74d6fc16",
+        "translationSha256": "970f1c2414815739da7d6b4a14ab62b4d1b0ac059997a464a6082b64ed23a2af",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -730,7 +730,7 @@
   "renderedSite": {
     "pages": 136,
     "idPages": 45,
-    "links": 10142,
+    "links": 10145,
     "failures": []
   },
   "previewHTTP": {

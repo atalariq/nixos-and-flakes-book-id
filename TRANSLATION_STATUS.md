@@ -27,7 +27,7 @@ tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
   dan pemilih bahasa dilokalkan. Komentar Giscus memakai bahasa Indonesia.
 - **PASS** `pnpm run docs:build`: produksi berhasil, 136 halaman HTML terbangun.
 - **PASS** audit hasil render: 45 halaman ID memiliki `lang="id-ID"`, canonical `/id/`,
-  atribusi, dan pemilih bahasa. Sebanyak 10.142 tautan/referensi aset diperiksa pada
+  atribusi, dan pemilih bahasa. Sebanyak 10.145 tautan/referensi aset diperiksa pada
   **semua** halaman EN/ZH/ID dan 404, tanpa target atau fragmen rusak.
 - **PASS** `pnpm run check`: Prettier dan typos. Pengecualian kamus Inggris hanya berlaku
   bagi prosa ID, konfigurasi locale ID, laporan/glosarium terjemahan, dan satu literal
@@ -36,7 +36,7 @@ tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
   valid dalam audit render. Canonical dan bahasa EN/ZH mempertahankan perilaku sumber.
 - **PASS** HTTP preview: `/`, `/zh/`, `/id/`, dan bab Home Manager `/id/` merespons 200.
 
-Angka kebahasaan: **1.600/1.628 kalimat (98,28%) ≤25 kata**; **943/943 paragraf (100%)
+Angka kebahasaan: **1.599/1.627 kalimat (98,28%) ≤25 kata**; **943/943 paragraf (100%)
 ≤120 kata**. Metode: token paragraf Markdown termasuk list dan kutipan, tanpa code fence
 atau tabel; pemisahan kalimat dengan `Intl.Segmenter("id")`, kata dipisahkan whitespace.
 Judul rujukan ikut terhitung bila berbentuk paragraf; metrik ini bukan penilaian makna.
@@ -52,6 +52,14 @@ independen.
 Bukti per halaman, hash SHA-256 sumber/terjemahan, metrik, dan hasil pemeriksaan tersimpan
 pada [TRANSLATION_QA.json](TRANSLATION_QA.json). Hash mengikat bukti ke isi berkas yang
 diperiksa. Audit otomatis melengkapi pemeriksaan makna, bukan menggantikannya.
+
+## Sinkronisasi upstream 2026-12-26
+
+Sumber dimajukan dari `5b36e47` ke `d15250a` (tiga commit upstream: #307, #308, #309).
+Perubahan EN/ZH diterapkan apa adanya, lalu padanan ID untuk
+`nixos-flake-and-module-system.md` dan `start-using-home-manager.md` diperbarui.
+Pemeriksaan format, audit pasangan, build produksi, dan audit render dijalankan ulang dan
+lulus. Uji HTTP preview tidak diulang; hasil di atas berasal dari pemeriksaan sebelumnya.
 
 ## Deviasi yang disengaja
 
@@ -152,4 +160,4 @@ serta pemeriksaan tautan. Detail hitungan dan hash tersedia pada JSON QA.
 | `docs/en/preface.md`                                               | `docs/id/preface.md`                                               | PASS   |
 | `docs/en/the-nix-language/index.md`                                | `docs/id/the-nix-language/index.md`                                | PASS   |
 
-Commit sumber: `5b36e479d21b57e80d248cfca92e30b3b71b570c`.
+Commit sumber: `d15250a1fbe298087fd73eb748afc28773201d04`.
