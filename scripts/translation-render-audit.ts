@@ -3,6 +3,9 @@ import path from "node:path"
 
 // Run after docs:build. Inspect real rendered routes, assets and fragment targets.
 const dist = path.resolve("docs/.vitepress/dist")
+// The address used for the build; a project site is served below a path such as /repo/.
+const site = process.env.TRANSLATION_SITE_URL || "/"
+const base = site === "/" ? "/" : new URL(site).pathname
 function walk(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const file = path.join(dir, entry.name)
@@ -27,7 +30,7 @@ for (const file of pages) {
     if (!html.includes('lang="id-ID"'))
       failures.push({ page: rel, link: "", reason: "language" })
     const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)
-    if (!canonical?.[1].startsWith("/id/"))
+    if (!canonical?.[1].startsWith(`${site}id/`))
       failures.push({ page: rel, link: canonical?.[1] || "", reason: "canonical" })
     if (
       !html.includes("Bahasa Indonesia") ||
@@ -35,12 +38,20 @@ for (const file of pages) {
       !html.includes("Ryan Yin")
     )
       failures.push({ page: rel, link: "", reason: "language switch or attribution" })
+    // The home page has no sidebar, so its footer stays visible and carries the notice.
+    if (rel !== "id/index.html" && !html.includes('class="translation-notice"'))
+      failures.push({ page: rel, link: "", reason: "translation notice" })
   }
   for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     const href = match[1].replaceAll("&amp;", "&")
     if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(href)) continue
     links++
-    const [pathname, fragment] = href.split("#")
+    const [url, fragment] = href.split("#")
+    if (url.startsWith("/") && !url.startsWith(base)) {
+      failures.push({ page: rel, link: href, reason: "outside base" })
+      continue
+    }
+    const pathname = url.startsWith("/") ? url.slice(base.length - 1) : url
     let target = pathname
       ? path.resolve(
           pathname.startsWith("/") ? dist : path.dirname(file),

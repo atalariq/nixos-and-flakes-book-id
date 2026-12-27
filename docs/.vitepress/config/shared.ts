@@ -10,6 +10,12 @@ const require = createRequire(import.meta.url)
 // `docs/`, the VitePress source directory (this file lives in docs/.vitepress/config).
 const DOCS_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 
+// Public address of the Indonesian translation, with a trailing slash. The Pages workflow
+// takes it from the repository settings, so a custom domain needs no change here. Unset in
+// local builds, which are served from "/".
+const TRANSLATION_SITE = process.env.TRANSLATION_SITE_URL
+const BASE = TRANSLATION_SITE ? new URL(TRANSLATION_SITE).pathname : "/"
+
 /**
  * Fallback Open Graph / Twitter description for pages without a hand-written
  * `description` frontmatter: the first substantial prose paragraph, with the
@@ -45,6 +51,7 @@ function deriveDescription(pageData: PageData): string | undefined {
 }
 
 export const shared = defineConfig({
+  base: BASE,
   // Whether to get the last updated timestamp for each page using Git.
   lastUpdated: true,
   // remove trailing `.html`
@@ -58,8 +65,8 @@ export const shared = defineConfig({
       hostname: "https://nixos-and-flakes.thiscute.world/",
       outDir: outDir,
       generateRobotsTxt: true,
-      // The translation has no declared production hostname yet. Do not publish
-      // its routes under the upstream hostname in the sitemap.
+      // The translation is published on another host, so its routes do not belong
+      // under the upstream hostname.
       exclude: fs.existsSync(path.join(DOCS_DIR, "id"))
         ? fs
             .readdirSync(path.join(DOCS_DIR, "id"), { recursive: true })
@@ -99,6 +106,21 @@ export const shared = defineConfig({
     }
   },
 
+  // The published site is the translation: visitors who arrive at the root go to /id/.
+  // Those coming from another page of the site chose English and stay. This must not be
+  // frontmatter head, which VitePress also runs when navigating within the site.
+  transformHead({ pageData }) {
+    if (!TRANSLATION_SITE || pageData.relativePath !== "index.md") return
+    const site = JSON.stringify(TRANSLATION_SITE)
+    return [
+      [
+        "script",
+        {},
+        `if (!document.referrer.startsWith(${site})) location.replace("id/")`,
+      ],
+    ]
+  },
+
   // markdown options
   markdown: {
     lineNumbers: true,
@@ -110,21 +132,28 @@ export const shared = defineConfig({
     },
   },
 
+  // VitePress does not add `base` to these.
   head: [
-    ["link", { rel: "icon", href: "/favicon-16x16.png", sizes: "16x16" }],
-    ["link", { rel: "icon", href: "/favicon-32x32.png", sizes: "32x32" }],
+    ["link", { rel: "icon", href: `${BASE}favicon-16x16.png`, sizes: "16x16" }],
+    ["link", { rel: "icon", href: `${BASE}favicon-32x32.png`, sizes: "32x32" }],
     // Google Search and Android Chrome
-    ["link", { rel: "icon", href: "/favicon-96x96.png", sizes: "96x96" }],
-    ["link", { rel: "icon", href: "/web-app-manifest-192x192.png", sizes: "192x192" }],
-    ["link", { rel: "icon", href: "/web-app-manifest-512x512.png", sizes: "512x512" }],
+    ["link", { rel: "icon", href: `${BASE}favicon-96x96.png`, sizes: "96x96" }],
+    [
+      "link",
+      { rel: "icon", href: `${BASE}web-app-manifest-192x192.png`, sizes: "192x192" },
+    ],
+    [
+      "link",
+      { rel: "icon", href: `${BASE}web-app-manifest-512x512.png`, sizes: "512x512" },
+    ],
     // For Apple iPhone/iPad
     [
       "link",
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" },
+      { rel: "apple-touch-icon", href: `${BASE}apple-touch-icon.png`, sizes: "180x180" },
     ],
 
     // site.manifest
-    ["link", { rel: "manifest", href: "/site.webmanifest" }],
+    ["link", { rel: "manifest", href: `${BASE}site.webmanifest` }],
 
     ["meta", { name: "theme-color", content: "#5f67ee" }],
     ["meta", { name: "og:type", content: "website" }],
@@ -233,9 +262,9 @@ function pageUrl(pageData: PageData): string {
     .replace(/\.md$/, "")
     .replace(/\/index$/, "/")
     .replace(/^index$/, "")
-  // A community translation may be previewed on a fork with no known hostname.
-  // Relative URLs resolve on that host, without claiming the upstream's /id/ pages.
-  if (localeOf(pageData) === "id") return `/${pathSegment}`
+  // Without a declared address, relative URLs resolve on whichever host serves the
+  // translation, without claiming the upstream's /id/ pages.
+  if (localeOf(pageData) === "id") return `${TRANSLATION_SITE ?? "/"}${pathSegment}`
   return `${SITE_ORIGIN}/${pathSegment}`
 }
 

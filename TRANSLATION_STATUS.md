@@ -6,9 +6,21 @@ rujukan, tabel bila ada, caption, frontmatter, dan navigasi. EN tetap root, ZH t
 `/zh/`, dan Indonesia tersedia di `/id/` dengan locale `id-ID`.
 
 Karya asli: **Ryan Yin, NixOS & Flakes Book**. Ini **terjemahan komunitas, bukan versi
-resmi atau karya asli**, dengan lisensi **CC BY-SA 4.0** yang sama. Atribusi dan penandaan
-terjemahan tersedia pada footer locale. `LICENSE.md` tidak diubah. Keputusan istilah
-tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
+resmi atau karya asli**, dengan lisensi **CC BY-SA 4.0** yang sama. Atribusi dan label AI
+tampil di awal setiap halaman isi, dan di footer pada beranda. `LICENSE.md` tidak diubah.
+Keputusan istilah tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
+
+## Publikasi
+
+Situs tayang di <https://www.atalariq.dev/nixos-and-flakes-book-id/> lewat GitHub Pages.
+Setiap push ke `indonesian` menjalankan `.github/workflows/pages.yml`: audit pasangan,
+build, audit render, lalu deploy. Alamat utamanya membuka `/id/`. Pembaca yang memilih
+English dari menu bahasa tetap mendapat beranda Inggris.
+
+Workflow mengisi `TRANSLATION_SITE_URL` dari pengaturan Pages di repo. `shared.ts` memakai
+nilai itu untuk `base`, path ikon, canonical, `og:url`, dan JSON-LD, jadi pindah ke domain
+sendiri tidak memerlukan perubahan kode. Tanpa variabel itu, build lokal tetap memakai
+`/`.
 
 ## Bukti QA
 
@@ -27,8 +39,9 @@ tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
   dan pemilih bahasa dilokalkan. Komentar Giscus memakai bahasa Indonesia.
 - **PASS** `pnpm run docs:build`: produksi berhasil, 136 halaman HTML terbangun.
 - **PASS** audit hasil render: 45 halaman ID memiliki `lang="id-ID"`, canonical `/id/`,
-  atribusi, dan pemilih bahasa. Sebanyak 10.145 tautan/referensi aset diperiksa pada
-  **semua** halaman EN/ZH/ID dan 404, tanpa target atau fragmen rusak.
+  atribusi, label AI, dan pemilih bahasa. Diuji pada build lokal dan build dengan alamat
+  Pages. Sebanyak 10.145 tautan/referensi aset diperiksa pada **semua** halaman EN/ZH/ID
+  dan 404, tanpa target atau fragmen rusak.
 - **PASS** `pnpm run check`: Prettier dan typos. Pengecualian kamus Inggris hanya berlaku
   bagi prosa ID, konfigurasi locale ID, laporan/glosarium terjemahan. Pemeriksaan EN/ZH
   dan kode lainnya tetap aktif.
@@ -87,12 +100,13 @@ Kekeliruan sumber yang dibiarkan mengikuti aslinya:
 4. Kutipan manual Nixpkgs dalam bab pemodulan (“A list of modules…”) tetap berbahasa
    Inggris agar bisa dicari di manual. “Domestic mirror” diterjemahkan sebagai mirror
    setempat dengan keterangan bahwa contohnya berada di Tiongkok.
-5. Atribusi terjemahan komunitas ditambahkan melalui footer locale, terpisah dari suara
-   penulis. Klaim historis, versi dependensi, dan saran sumber tidak diperbarui.
-6. Hostname produksi terjemahan belum ditentukan. Canonical, `og:url`, dan URL JSON-LD ID
-   memakai path `/id/` relatif terhadap origin situs. Rute ID dikecualikan dari sitemap
-   ber-hostname upstream agar tidak mengklaim deployment ID di domain Ryan Yin. Tidak ada
-   domain fork yang dibuat-buat; SEO EN/ZH tetap sama.
+5. Atribusi dan label AI terpisah dari suara penulis: di footer locale dan di kotak pada
+   awal halaman isi (`theme/TranslationNotice.vue`), karena VitePress menyembunyikan
+   footer jika ada sidebar. Tautan “Sunting halaman ini” di halaman ID mengarah ke fork
+   ini. Klaim historis, versi dependensi, dan saran sumber tidak diperbarui.
+6. Canonical, `og:url`, dan URL JSON-LD ID memakai alamat publik terjemahan. Rute ID
+   dikecualikan dari sitemap ber-hostname upstream agar tidak mengklaim deployment ID di
+   domain Ryan Yin. Canonical EN/ZH tetap mengarah ke situs aslinya.
 7. Instruksi umum AGENTS.md tentang pencerminan EN/ZH tidak diterapkan pada penambahan
    locale ini, sesuai instruksi tugas yang secara eksplisit melarang perubahan EN/ZH.
 
@@ -112,15 +126,13 @@ pnpm run docs:preview --host 127.0.0.1 --port 4173
 # Buka http://127.0.0.1:4173/id/
 ```
 
-Tidak ada rebuild NixOS, perubahan konfigurasi host, atau deployment yang dilakukan.
 `nix develop` menyiapkan dependensi pengembangan dan memasang hook pre-commit sebagaimana
 shellHook repo.
 
 ## Kegagalan dan pekerjaan tersisa
 
 Tidak ada kegagalan validasi yang tersisa. Tidak ada path EN yang belum diterjemahkan.
-Hostname publik belum ditentukan; solusi canonical relatif dan pengecualian sitemap sudah
-aktif, sehingga ini bukan penghambat preview atau kelengkapan locale.
+Review manusia belum dilakukan.
 
 ## Daftar halaman
 
