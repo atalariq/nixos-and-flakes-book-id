@@ -20,8 +20,8 @@ Teknik ini punya banyak kegunaan. Beberapa yang umum di antaranya:
      paket yang terdampak.
 
 3. Dalam kompilasi lintas arsitektur sistem, kamu bisa membuat beberapa instans nixpkgs
-   untuk memilih penggunaan simulasi QEMU bagi kompilasi dan kompilasi silang di lokasi
-   berbeda, atau menambahkan beragam parameter kompilasi GCC.
+   agar bisa memilih antara kompilasi dengan simulasi QEMU dan kompilasi silang di bagian
+   yang berbeda, atau menambahkan beragam parameter kompilasi GCC.
 
 Jadi, membuat beberapa instans nixpkgs sangat menguntungkan.
 

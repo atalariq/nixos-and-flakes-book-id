@@ -20,7 +20,7 @@ sudo nixos-rebuild switch --flake .#myhost --show-trace -L -v
 > `<nixpkgs>`. Sebagai gantinya, gunakan `nix repl -f flake:nixpkgs` untuk memuat nixpkgs.
 
 Sepanjang panduan ini, kita sering memakai nix repl `<nixpkgs>` untuk memeriksa kode
-sumber. Ini alat yang andal untuk membantu memahami cara kerja berbagai hal dalam Nix.
+sumber. Ini alat yang ampuh untuk membantu memahami cara kerja berbagai hal dalam Nix.
 
 Mari lihat lebih dekat pesan bantuan nix repl:
 

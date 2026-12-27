@@ -6,7 +6,7 @@ Nix bisa dipasang dengan beberapa cara:
 2. Sebagai pengelola lingkungan sistem di NixOS, distribusi Linux yang memakai Nix untuk
    pengelolaan sistem.
 
-Buku ini terutama membahas penggunaan NixOS dan Flakes. Karena itu, kita akan melewati
+Buku ini terutama membahas penggunaan NixOS dan Flakes. Karena itu, kita akan melewatkan
 materi yang hanya berkaitan dengan Nix (seperti instalasi di macOS, Linux, atau WSL).
 
 Proses instalasi NixOS cukup mudah, tetapi kita tidak akan membahas rinciannya di sini.

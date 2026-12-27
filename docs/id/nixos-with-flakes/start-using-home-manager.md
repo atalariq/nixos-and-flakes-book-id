@@ -222,7 +222,7 @@ dengan perubahan khusus Home Manager yang disorot:
 
 `home-manager.users.ryan` harus cocok dengan pengguna yang dideklarasikan dalam
 konfigurasi NixOS. Jika pengguna itu belum dibuat, tambahkan ke `configuration.nix`
-sebelum beralih:
+sebelum menerapkan konfigurasi:
 
 ```nix
 users.users.ryan = {
@@ -292,7 +292,7 @@ Manfaat pendekatan ini:
    bisa meningkatkan portabilitas konfigurasi.
 1. Jika memerlukan dukungan banyak pengguna, perangkat lunak dan konfigurasi yang dipasang
    melalui Home Manager bisa mengisolasi lingkungan pengguna dengan lebih baik. Ini
-   mencegah konflik konfigurasi dan versi perangkat lunak antar-pengguna.
+   mencegah konflik konfigurasi dan versi perangkat lunak antarpengguna.
 
 ## Bagaimana Memakai Paket yang Dipasang Home Manager dengan Hak Akses Istimewa? {#how-to-use-packages-installed-by-home-manager-with-privileged-access}
 

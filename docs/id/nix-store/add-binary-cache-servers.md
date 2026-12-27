@@ -175,8 +175,8 @@ sudo nixos-rebuild switch --option substituters "https://nix-community.cachix.or
 ```
 
 Pilih salah satu dari ketiga cara di atas untuk konfigurasi dan deployment. Setelah
-deployment berhasil, semua paket berikutnya akan mengutamakan pencarian cache dari sumber
-mirror dalam negeri.
+deployment berhasil, semua paket berikutnya akan mengutamakan pencarian cache dari mirror
+setempat (dalam contoh ini, mirror di Tiongkok).
 
 > Jika hostname sistemmu bukan `my-nixos`, ubah nama `nixosConfigurations` dalam
 > `flake.nix` atau gunakan `--flake /etc/nixos#my-nixos` untuk menentukan nama
@@ -188,11 +188,11 @@ Seperti disebutkan sebelumnya, `substituters` yang diatur dengan ketiga cara aka
 menimpa. Namun, keadaan yang ideal seharusnya:
 
 1. Pada tingkat sistem dalam `/etc/nix/nix.conf`, atur hanya `substituters` dan
-   `trusted-public-keys` paling umum, seperti server cache resmi dan sumber mirror dalam
-   negeri.
+   `trusted-public-keys` paling umum, seperti server cache resmi dan mirror setempat
+   (dalam contoh di atas, mirror di Tiongkok).
 2. Dalam `flake.nix` setiap proyek flake, atur `substituters` dan `trusted-public-keys`
    khusus proyek tersebut, seperti server cache tidak resmi nix-community.
-3. Saat membangun proyek flake, nix harus **menggabungkan** `substituters` dan
+3. Saat membangun proyek flake, nix semestinya **menggabungkan** `substituters` dan
    `trusted-public-keys` yang diatur dalam `flake.nix` dan `/etc/nix/nix.conf`.
 
 Nix menyediakan

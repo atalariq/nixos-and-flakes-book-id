@@ -5,7 +5,7 @@ diunduh dari internet mungkin tidak langsung berjalan di NixOS. Namun, ada berba
 agar biner tersebut bisa berfungsi dengan baik.
 
 Untuk panduan menyeluruh berisi sepuluh pendekatan menjalankan biner unduhan di NixOS,
-saya menyarankan artikel
+saya menyarankan membaca artikel
 [Different methods to run a non-nixos executable on Nixos](https://unix.stackexchange.com/questions/522822/different-methods-to-run-a-non-nixos-executable-on-nixos)
 dan melihat [nix-alien](https://github.com/thiagokokada/nix-alien). Atau, jika sudah
 terbiasa dengan Docker, menjalankan biner dalam kontainer Docker juga merupakan pilihan

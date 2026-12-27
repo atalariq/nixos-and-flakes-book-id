@@ -13,7 +13,7 @@ perintah sederhana. Konfigurasi NixOS menjadi dokumentasi semua perubahan pada O
 sekaligus dipakai untuk membangun OS itu sendiri secara otomatis.
 
 Berkas konfigurasi NixOS seperti **kode sumber** sebuah program. Selama kode sumber utuh,
-program identik mudah diubah, ditinjau, atau dibangun ulang. Sebaliknya, snapshot sistem
+programnya mudah diubah, ditinjau, atau dibuat ulang persis. Sebaliknya, snapshot sistem
 seperti program biner hasil kompilasi kode sumber, sehingga jauh lebih sulit diubah atau
 ditinjau. Selain itu, ukuran snapshot besar, sehingga berbagi atau memindahkannya lebih
 mahal dibandingkan kode sumber.
@@ -99,7 +99,7 @@ memberikan keuntungan tersendiri.
 
 ## error: collision between `...` and `...` {#error-collision-between-and}
 
-Kesalahan ini muncul saat kamu memasang dua paket yang bergantung pada pustaka sama dengan
+Kesalahan ini muncul saat memasang dua paket yang bergantung pada pustaka yang sama dengan
 versi berbeda dalam profil yang sama (modul home atau modul nixos).
 
 Misalnya, jika konfigurasinya sebagai berikut:

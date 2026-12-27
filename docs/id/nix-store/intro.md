@@ -114,7 +114,7 @@ otomatis ditambahkan ke `/nix/var/nix/gcroots/`. Jadi, hasil build ini bisa dibe
 oleh mekanisme pengumpulan sampah. Kamu bisa memakai `nix-instantiate` dengan
 `keep-outputs = true` dan cara lain untuk mencegahnya. Namun, saat ini saya lebih menyukai
 server cache biner sendiri dengan masa penyimpanan cache lebih lama (misalnya satu tahun),
-lalu mengirim data ke sana. Dengan begitu, hasil build bisa dibagikan antar-mesin dan
+lalu mengirim data ke sana. Dengan begitu, hasil build bisa dibagikan antarmesin dan
 terhindar dari pembersihan oleh pengumpulan sampah lokal. Dua tujuan tercapai sekaligus.
 
 ## Cache Biner {#binary-cache}
@@ -133,8 +133,8 @@ menghindari proses build lokal yang memakan waktu.
 Nix menyediakan server cache biner resmi di <https://cache.nixos.org>, yang menyimpan
 hasil build sebagian besar paket nixpkgs untuk arsitektur CPU umum. Saat kamu menjalankan
 perintah build Nix di mesin lokal, Nix terlebih dahulu mencari cache biner yang sesuai
-pada server cache. Jika ditemukan, berkas cache langsung diunduh, melewati kompilasi lokal
-yang memakan waktu dan sangat mempercepat proses build.
+pada server cache. Jika ditemukan, berkas cache langsung diunduh tanpa kompilasi lokal
+yang memakan waktu, sehingga proses build jauh lebih cepat.
 
 ## Model Kepercayaan Cache Biner Nix {#nix-binary-cache-trust-model}
 

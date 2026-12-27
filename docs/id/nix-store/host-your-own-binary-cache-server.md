@@ -14,7 +14,7 @@ ulang semua paket kustom pada setiap mesin, yang bisa memakan waktu dan banyak m
 Keadaan ini lebih buruk pada platform berkinerja rendah seperti Raspberry Pi.
 
 Dokumen ini akan memperlihatkan cara menyiapkan server cache biner Nix sendiri dengan
-layanan S3 (seperti MinIO), untuk berbagi hasil build antar-mesin dan mengatasi masalah
+layanan S3 (seperti MinIO), untuk berbagi hasil build antarmesin dan mengatasi masalah
 tadi.
 
 ## Prasyarat {#prerequisites}

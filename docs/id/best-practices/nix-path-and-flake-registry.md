@@ -5,8 +5,8 @@
 Path pencarian Nix dikendalikan oleh variabel lingkungan `NIX_PATH`. Formatnya sama dengan
 variabel lingkungan Linux `PATH`, berupa beberapa path yang dipisahkan titik dua.
 
-Path dalam ekspresi Nix yang berbentuk `<name>` diselesaikan menggunakan path bernama
-`name` dari `NIX_PATH`.
+Path dalam ekspresi Nix yang berbentuk `<name>` dicari melalui path bernama `name` dari
+`NIX_PATH`.
 
 Pola penggunaan ini tidak lagi disarankan dengan fitur Flakes. Build Flake menjadi
 bergantung pada variabel lingkungan `NIX_PATH` yang bisa berubah, sehingga mengganggu
@@ -31,8 +31,8 @@ diunduh, `flake.nix` di dalamnya dicari, dan paket `ponysay` yang bersesuaian di
 
 ## NIX_PATH dan Flake Registry Kustom {#custom-nix-path-and-flake-registry-1}
 
-> **CATATAN: Pemula sebaiknya melewati bagian ini! Menonaktifkan `nix-channel` dengan cara
-> yang keliru bisa merepotkan.**
+> **CATATAN: Pemula sebaiknya melewatkan bagian ini! Menonaktifkan `nix-channel` dengan
+> cara yang keliru bisa merepotkan.**
 
 Peran `NIX_PATH` dan Flake Registry sudah dijelaskan sebelumnya. Dalam penggunaan
 sehari-hari, biasanya kita ingin `nixpkgs` dalam perintah seperti

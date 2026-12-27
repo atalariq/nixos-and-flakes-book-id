@@ -10,7 +10,7 @@ Salah satu keunggulan utama NixOS dibandingkan distribusi lain adalah reproduksi
 dan konfigurasi deklaratifnya. Keduanya memungkinkan pengguna mereplikasi lingkungan
 sistem yang konsisten di beberapa mesin.
 
-NixOS memang andal, tetapi keunggulannya juga disertai peningkatan kerumitan sistem. Ini
+NixOS memang canggih, tetapi keunggulannya juga disertai peningkatan kerumitan sistem. Ini
 membuatnya lebih sulit bagi pendatang baru. Salah satu kendala utamanya: pengetahuan yang
 dikumpulkan dari distribusi Linux lain tidak mudah diterapkan pada NixOS. Kendala lainnya,
 dokumentasi resmi dan komunitas sering tersebar dan usang. Masalah-masalah ini menyulitkan
@@ -19,8 +19,8 @@ banyak pemula NixOS.
 Masalah tersebut terlihat pada fitur eksperimental pengelola paket Nix yang bernama
 Flakes. Terinspirasi pengelola paket seperti npm dan Cargo, Flakes memakai `flake.nix`
 untuk mencatat semua dependensi eksternal dan `flake.lock` untuk mengunci versinya. Ini
-sangat meningkatkan reproduksibilitas dan kemampuan menggabungkan konfigurasi pengelola
-paket Nix maupun NixOS.
+sangat meningkatkan reproduksibilitas dan kemampuan komposisi pengelola paket Nix maupun
+konfigurasi NixOS.
 
 Keunggulan Flakes membuatnya sangat populer di komunitas. Menurut survei resmi, lebih dari
 separuh repositori Nix baru yang dibuat di GitHub kini memakai Flakes.

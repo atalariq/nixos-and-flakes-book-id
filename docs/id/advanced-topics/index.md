@@ -44,7 +44,7 @@ Ada juga banyak video resmi di kanal YouTube
   inti komunitas Nix seperti Eelco Dolstra dan Armijn Hemel. Materinya mencakup sejarah
   pengembangan Nix, sejarah NixOS, masa depan Nix, dan topik lainnya.
 - [Summer of Nix 2023 — Nix Developer Dialogues](https://www.youtube.com/playlist?list=PLt4-_lkyRrOPcBuz_tjm6ZQb-6rJjU3cf):
-  Rangkaian dialog antar-anggota inti komunitas Nix pada 2023. Materinya mencakup evolusi
+  Rangkaian dialog antaranggota inti komunitas Nix pada 2023. Materinya mencakup evolusi
   dan tantangan arsitektur Nixpkgs, penjelajahan sistem modul Nix, pembahasan ekosistem
   Nix, penerapan AI dalam Nixpkgs, serta penerapan Nix dalam dunia komersial dan ekonomi
   sumber terbuka.
@@ -57,7 +57,7 @@ komunitas. Berikut beberapa yang populer untuk dicoba:
 - [flake-parts](https://github.com/hercules-ci/flake-parts): Menyederhanakan penulisan dan
   pemeliharaan konfigurasi dengan sistem modul Module.
 - [flake-utils-plus](https://github.com/gytis-ivaskevicius/flake-utils-plus): Paket pihak
-  ketiga yang meningkatkan konfigurasi Flake dan menyediakan fitur tambahan yang andal.
+  ketiga yang meningkatkan konfigurasi Flake dan menyediakan fitur tambahan yang canggih.
 
 Masih banyak proyek komunitas berharga lainnya yang layak dijelajahi. Berikut beberapa
 contohnya:
@@ -65,7 +65,7 @@ contohnya:
 - [nix-output-monitor](https://github.com/maralorn/nix-output-monitor): Menampilkan
   kemajuan build paket Nix dengan menarik, disertai informasi tambahan seperti waktu dan
   log build.
-- [agenix](https://github.com/ryantm/agenix): Alat pengelolaan rahasia.
+- [agenix](https://github.com/ryantm/agenix): Alat pengelolaan data rahasia (secrets).
 - [colmena](https://github.com/nix-community/colmena): Alat deployment NixOS.
 - [lanzaboote](https://github.com/nix-community/lanzaboote): Mengaktifkan secure boot
   untuk NixOS.

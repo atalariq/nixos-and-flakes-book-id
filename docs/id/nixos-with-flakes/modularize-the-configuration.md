@@ -56,7 +56,7 @@ benar. Perilaku spesifiknya bisa kamu jelajahi sendiri.
 
 > Saya hanya menemukan penjelasan `imports` dalam
 > [Nixpkgs-Unstable Official Manual - evalModules Parameters](https://nixos.org/manual/nixpkgs/unstable/#module-system-lib-evalModules-parameters):
-> `Daftar modul. Modul-modul ini digabungkan untuk membentuk konfigurasi akhir.` Agak
+> `A list of modules. These are merged together to form the final configuration.` Agak
 > ambigu...
 
 Dengan bantuan `imports`, kita bisa memecah `home.nix` dan `configuration.nix` menjadi

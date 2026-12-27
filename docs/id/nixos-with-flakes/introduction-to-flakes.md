@@ -1,7 +1,7 @@
 # Pengantar Flakes {#introduction-to-flakes}
 
 Fitur eksperimental flakes merupakan perkembangan besar bagi Nix. Fitur ini memperkenalkan
-kebijakan pengelolaan dependensi antar-ekspresi Nix, serta meningkatkan reproduksibilitas,
+kebijakan pengelolaan dependensi antarekspresi Nix, serta meningkatkan reproduksibilitas,
 kemampuan komposisi, dan kemudahan penggunaan dalam ekosistem Nix. Meski masih merupakan
 fitur eksperimental, flakes sudah banyak dipakai oleh komunitas Nix.[^1]
 
@@ -10,7 +10,7 @@ Flakes merupakan salah satu perubahan terbesar yang pernah terjadi dalam proyek 
 Sederhananya, jika pernah memakai JavaScript/Go/Rust/Python, kamu semestinya sudah
 mengenal berkas seperti `package.json`/`go.mod`/`Cargo.toml`/`pyproject.toml`. Dalam
 bahasa-bahasa pemrograman ini, berkas tersebut dipakai untuk menggambarkan dependensi
-antar-paket perangkat lunak dan cara membangun proyek.
+antarpaket perangkat lunak dan cara membangun proyek.
 
 Demikian pula, pengelola paket bahasa-bahasa ini memakai berkas seperti
 `package-lock.json`/`go.sum`/`Cargo.lock`/`poetry.lock` untuk mengunci versi dependensi,
@@ -20,7 +20,7 @@ Flakes meminjam gagasan dari pengelola paket ini untuk meningkatkan reproduksibi
 kemampuan komposisi, dan kemudahan penggunaan ekosistem Nix.
 
 Flakes memperkenalkan `flake.nix`, serupa dengan `package.json`, untuk menggambarkan
-dependensi antar-paket Nix dan cara membangun proyek. Selain itu, tersedia `flake.lock`,
+dependensi antarpaket Nix dan cara membangun proyek. Selain itu, tersedia `flake.lock`,
 seperti `package-lock.json`, untuk mengunci versi dependensi demi memastikan
 reproduksibilitas proyek.
 
@@ -28,7 +28,7 @@ Di sisi lain, fitur eksperimental Flakes tidak merusak rancangan asli Nix pada t
 pengguna. Dua berkas baru yang diperkenalkan Flakes, `flake.nix`/`flake.lock`, hanyalah
 pembungkus bagi konfigurasi Nix lainnya. Pada bab-bab berikutnya, kita akan melihat bahwa
 fitur Flakes memberikan cara baru yang lebih praktis untuk mengelola dependensi
-antar-ekspresi Nix berdasarkan rancangan asli Nix.
+antarekspresi Nix berdasarkan rancangan asli Nix.
 
 ## Peringatan tentang Flakes <Badge type="danger" text="perhatian" /> {#a-word-of-caution-about-flakes}
 

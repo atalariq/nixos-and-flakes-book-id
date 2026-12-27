@@ -95,7 +95,7 @@ NixOS juga mengaktifkannya. Python bawaannya menyertakan berkas penanda
 `EXTERNALLY-MANAGED`, dan pesan khusus tentang `/nix/store` pada kesalahan di atas
 merupakan isi berkas tersebut.
 
-Untuk proyek baru, kami langsung menyarankan [uv](https://github.com/astral-sh/uv).
+Untuk proyek baru, saya langsung menyarankan [uv](https://github.com/astral-sh/uv).
 `uv venv` membuat lingkungan virtual, sedangkan `uv add` / `uv run` mengelola dependensi
 dan menjalankan perintah. uv juga kompatibel dengan pip: `uv pip install` bekerja dalam
 lingkungan virtual seperti pip. uv sendiri tersedia sebagai paket dalam nixpkgs.
