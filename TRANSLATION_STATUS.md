@@ -36,7 +36,7 @@ sendiri tidak memerlukan perubahan kode. Tanpa variabel itu, build lokal tetap m
 - **PASS** semua anchor sumber dipertahankan dan tautan lokal beserta fragmennya valid.
 - **PASS** seluruh 48 entri navbar/sidebar valid di `/id/`; semua 44 halaman isi tercakup
   sidebar, ditambah beranda melalui navbar. Label tema, pencarian, prev/next, mode warna,
-  dan pemilih bahasa dilokalkan. Komentar Giscus memakai bahasa Indonesia.
+  dan pemilih bahasa dilokalkan.
 - **PASS** `pnpm run docs:build`: produksi berhasil, 136 halaman HTML terbangun.
 - **PASS** audit hasil render: 45 halaman ID memiliki `lang="id-ID"`, canonical `/id/`,
   atribusi, label AI, dan pemilih bahasa. Diuji pada build lokal dan build dengan alamat
@@ -109,6 +109,9 @@ Kekeliruan sumber yang dibiarkan mengikuti aslinya:
    domain Ryan Yin. Canonical EN/ZH tetap mengarah ke situs aslinya.
 7. Instruksi umum AGENTS.md tentang pencerminan EN/ZH tidak diterapkan pada penambahan
    locale ini, sesuai instruksi tugas yang secara eksplisit melarang perubahan EN/ZH.
+8. Google Analytics dan komentar Giscus milik penulis asli dihapus dari situs ini, supaya
+   data kunjungan dan komentar pembaca tidak masuk ke akun upstream. Audit render menolak
+   build yang memuatnya lagi.
 
 ## Menjalankan ulang validasi dan preview
 

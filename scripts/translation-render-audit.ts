@@ -72,6 +72,15 @@ for (const file of pages) {
       failures.push({ page: rel, link: href, reason: "missing fragment" })
   }
 }
+// A merge from upstream can bring back its author's analytics and comment widget, which
+// would send this site's readers and comments to accounts that are not ours.
+for (const file of walk(dist).filter((p) => /\.(html|js)$/.test(p)))
+  if (/googletagmanager\.com|giscus\.app/.test(fs.readFileSync(file, "utf8")))
+    failures.push({
+      page: path.relative(dist, file),
+      link: "",
+      reason: "upstream analytics or comments",
+    })
 const expected = walk(path.resolve("docs/en")).filter((file) =>
   file.endsWith(".md")
 ).length

@@ -172,22 +172,7 @@ export const shared = defineConfig({
         content: "https://nixos-and-flakes.thiscute.world/nixos-and-flakes-book.webp",
       },
     ],
-
-    [
-      "script",
-      {
-        async: "",
-        src: "https://www.googletagmanager.com/gtag/js?id=G-N90909Y4XL",
-      },
-    ],
-    [
-      "script",
-      {},
-      `window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-N90909Y4XL');`,
-    ],
+    // Upstream loads its author's Google Analytics here; this site must not.
   ],
 
   themeConfig: {
