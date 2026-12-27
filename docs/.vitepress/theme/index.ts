@@ -2,13 +2,18 @@
 import DefaultTheme from "vitepress/theme"
 import giscusTalk from "vitepress-plugin-comment-with-giscus"
 import { useData, useRoute } from "vitepress"
-import { toRefs } from "vue"
+import { h, toRefs } from "vue"
+import TranslationNotice from "./TranslationNotice.vue"
 
 // custom CSS
 import "../style/print.css"
 
 export default {
   ...DefaultTheme,
+  // VitePress hides the footer on pages with a sidebar, so the translation notice needs
+  // its own place above the content.
+  Layout: () =>
+    h(DefaultTheme.Layout, null, { "doc-before": () => h(TranslationNotice) }),
   enhanceApp(ctx) {
     DefaultTheme.enhanceApp(ctx)
     // ...

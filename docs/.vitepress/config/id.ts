@@ -16,12 +16,13 @@ export const id = defineConfig({
     lastUpdated: { text: "Terakhir diperbarui" },
     docFooter: { prev: "Sebelumnya", next: "Berikutnya" },
     editLink: {
-      pattern: "https://github.com/ryan4yin/nixos-and-flakes-book/edit/main/docs/:path",
+      pattern:
+        "https://github.com/atalariq/nixos-and-flakes-book-id/edit/indonesian/docs/:path",
       text: "Sunting halaman ini di GitHub",
     },
     footer: {
       message:
-        'Terjemahan komunitas Bahasa Indonesia, bukan versi resmi. Karya asli Ryan Yin. Berlisensi <a href="http://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1" target="_blank">CC BY-SA 4.0</a>.',
+        'Terjemahan komunitas bahasa Indonesia, bukan versi resmi; dibuat dan diperiksa dengan bantuan AI, belum ditinjau manusia. Karya asli Ryan Yin. Berlisensi <a href="http://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1" target="_blank">CC BY-SA 4.0</a>.',
       copyright:
         'Hak cipta © 2023–sekarang <a href="https://github.com/ryan4yin" target="_blank">Ryan Yin</a>',
     },
