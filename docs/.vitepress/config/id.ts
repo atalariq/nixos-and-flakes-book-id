@@ -13,7 +13,11 @@ export const id = defineConfig({
     langMenuLabel: "Ganti bahasa",
     skipToContentLabel: "Langsung ke isi",
     outline: { label: "Di halaman ini" },
-    lastUpdated: { text: "Terakhir diperbarui" },
+    lastUpdated: {
+      text: "Terakhir diperbarui",
+      // Otherwise the date follows the browser language, e.g. 12/27/26.
+      formatOptions: { dateStyle: "long", forceLocale: true },
+    },
     docFooter: { prev: "Sebelumnya", next: "Berikutnya" },
     editLink: {
       pattern:
