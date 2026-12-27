@@ -127,15 +127,9 @@ for (const source of files(path.join(root, "en"))) {
     links.filter((s) => /^(https?:|mailto:)/.test(s)).sort()
   if (JSON.stringify(external(en.links)) !== JSON.stringify(external(id.links)))
     errors.push("externalLinks")
-  const englishQuote =
-    "A list of modules. These are merged together to form the final configuration."
-  const translatedQuote =
-    "Daftar modul. Modul-modul ini digabungkan untuk membentuk konfigurasi akhir."
-  const code = (items: string[]) =>
-    items.filter((s) => s !== englishQuote && s !== translatedQuote)
   if (
-    JSON.stringify([...new Set(code(en.inlineCode))].sort()) !==
-    JSON.stringify([...new Set(code(id.inlineCode))].sort())
+    JSON.stringify([...new Set(en.inlineCode)].sort()) !==
+    JSON.stringify([...new Set(id.inlineCode)].sort())
   )
     errors.push("inlineCode")
   const broken: string[] = []

@@ -16,8 +16,8 @@
       "reading": {
         "method": "Markdown paragraphs including lists and quotations; excludes tables and code fences; Intl.Segmenter id sentences; whitespace-delimited words",
         "sentences": 1627,
-        "sentencesAtMost25Words": 1599,
-        "shortSentencePercent": 98.27904118008605,
+        "sentencesAtMost25Words": 1598,
+        "shortSentencePercent": 98.21757836508912,
         "paragraphs": 943,
         "paragraphsAtMost120Words": 943,
         "shortParagraphPercent": 100
@@ -27,7 +27,7 @@
       {
         "path": "advanced-topics/index.md",
         "sourceSha256": "894eacb4a2bcfd61f892f0644df585dc545cc99722e872a8e141dc5a1debf584",
-        "translationSha256": "7eda94303f0d44aa5ddda9f17177af4b14d20d701b4a2728ffab7f504812e99d",
+        "translationSha256": "e4b9604648d219f0b714d71f169ef1fce69710c2023899274c6dcec1887cee7d",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -57,7 +57,7 @@
       {
         "path": "best-practices/debugging.md",
         "sourceSha256": "c87a28b76ab92ade87267da52ba4e9969d533659a570ae614b68cf79e6b6a336",
-        "translationSha256": "5518f5ee95793cc185da603fb3a5eb8ab84585e740bf0976a76994fb17d6a22a",
+        "translationSha256": "01f7d0443099b1d88a63d96b5eba77a8aee05011b23cde2a9cede31aba689e14",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -75,7 +75,7 @@
       {
         "path": "best-practices/intro.md",
         "sourceSha256": "176e2596398a57ac48181d94402cc0a039c41635595f32f5b5504bed5a9028ed",
-        "translationSha256": "3b6ede54db6a8a382677cec4a5956145608b9102cca8415607463b8c029a21a4",
+        "translationSha256": "5fa8726405ae5e39e5e51d3aaeb81cd48e5685be775a69d89a658473eb38cd44",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -90,7 +90,7 @@
       {
         "path": "best-practices/nix-path-and-flake-registry.md",
         "sourceSha256": "62f5ffb8301de398e56cd29b2931f129094bd16c2259065d796e7880f81669e5",
-        "translationSha256": "1b1191208f002365cb676b5b9d08337e07585b7b4e8fb4b0651ae808d34071d1",
+        "translationSha256": "c14cba49b8e9052cdf83e552620d27e72259127debae99175d7ddf6aecc36bec",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -120,7 +120,7 @@
       {
         "path": "best-practices/run-downloaded-binaries-on-nixos.md",
         "sourceSha256": "a357ba815bc12ea95d20d279c28a06b49e23b95cc4de7dec84f36bb8d332e00c",
-        "translationSha256": "4ad53bae9e4bc267d1de4982ef56b909b2ae4ed5f2ef1d3eefa2ce719c7576fa",
+        "translationSha256": "188da1508805eb71aa93e7b3bc32304580364267c9486cf65dfb637e91a5d6af",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -165,7 +165,7 @@
       {
         "path": "development/dev-environments.md",
         "sourceSha256": "2d6df3c63665b9b454c08728be6e0150b2907507f3141a1e7e34385a2004b08f",
-        "translationSha256": "dc57dffec2daf81411a20bf2e98561ea42daf35ab632cbed55e0b2c12469e939",
+        "translationSha256": "8afdd161809c50ffe09db79c61d4a7fb73d2e9beea0de5984867fbf571e14e54",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -245,7 +245,7 @@
       {
         "path": "faq/index.md",
         "sourceSha256": "d695e073eeab466b05ea9933f39713744218658ad44f497d34290358739e5e15",
-        "translationSha256": "4be3984a43d97eaf1f1d4aa1c9beef117ceed49f4446727fb2d6ddd46ab98372",
+        "translationSha256": "7e11ef389c5cddb69d35782d6c5795b5824d73dd2c740377e32ad90e4469fc33",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -305,7 +305,7 @@
       {
         "path": "introduction/installation.md",
         "sourceSha256": "ea5e89dfd79497de30799f95e93680bd964c0d09ce9804cbd320f7dd6c01e472",
-        "translationSha256": "7c9f7d9196d65e743795103603244984eddd3044da503233a4ff5d3d63d84369",
+        "translationSha256": "5c73480a692249cfed5402d815b9f8665d61a466ea8cba954874f55f6d9bc45a",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -320,7 +320,7 @@
       {
         "path": "nix-store/add-binary-cache-servers.md",
         "sourceSha256": "a862b4823c5ad69d7dd4f22c0faa9f7cd23ce5491c7c4b372771294d308dc3d4",
-        "translationSha256": "aac67d6030ed3099c7ac673327d6559ef32055bc25671fac8747714ee5f0ef34",
+        "translationSha256": "3ba9648dba3491453916ab32729ccabe208115f11414213b9efda822e8761b13",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -335,7 +335,7 @@
       {
         "path": "nix-store/host-your-own-binary-cache-server.md",
         "sourceSha256": "92bad4e11e60d575f33472a60cfd4902ba60133047b5ce0b6a02a0aa39568733",
-        "translationSha256": "c176ef9ff2ca5baedb9cc4a4ca2f4d17c9df85d24a606b624d4c29c30fca43c4",
+        "translationSha256": "38ad4dee04c7e333474daf45ba58f02385f659a14be7d179473fc22b314146da",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -354,7 +354,7 @@
       {
         "path": "nix-store/intro.md",
         "sourceSha256": "1d134e1f0df9c243429d1114ece33dae8cb8db8d6fe09bead8de4f6373679219",
-        "translationSha256": "8cf024eb482a05ec1d2063749eca311876c089adc1d6d7d03d0e7aba81999057",
+        "translationSha256": "50c1f4773180a64732445db29f5dfd3b6cbe52921de52654394bc6f055ed7d4f",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -399,7 +399,7 @@
       {
         "path": "nixos-with-flakes/introduction-to-flakes.md",
         "sourceSha256": "04cc34fa9b78747f1c901e5644d31aa5c59539bae472c4ad303cbd7535f7d358",
-        "translationSha256": "6972a93c6193d32a1449de2c170b1739e6c94718cd20b286537a9bbe5ae843fb",
+        "translationSha256": "d788e0b796b23af927400a9da7dc5fb1512f94a828df77de10f56910bd1f8081",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -414,7 +414,7 @@
       {
         "path": "nixos-with-flakes/modularize-the-configuration.md",
         "sourceSha256": "97c7683afd42840d767d8301a755e38a51226eda57252d8d0f635402a8fafe91",
-        "translationSha256": "18ee50a1408c75149414dacdb7ef25fcd900c6c58e8e22c1472e942230e44d55",
+        "translationSha256": "4cf38394ab1d4d625361253a21de13595758c84f25a1fd5be585bcce38721565",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -489,7 +489,7 @@
       {
         "path": "nixos-with-flakes/start-using-home-manager.md",
         "sourceSha256": "7fe90a9e6b10952e00098bcb21bd3939a32d1a80194ddf8113f6de9a74d6fc16",
-        "translationSha256": "970f1c2414815739da7d6b4a14ab62b4d1b0ac059997a464a6082b64ed23a2af",
+        "translationSha256": "fdaf431382c4fa20f647ed966965cd82bacf19a0d2a5f803b2fd1fd8ba116cf7",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -549,7 +549,7 @@
       {
         "path": "nixpkgs/multiple-nixpkgs.md",
         "sourceSha256": "aedde7a1ed723ea0a447bd674fef82624adb6896adf6d2c1e5e1786ccd95d1d5",
-        "translationSha256": "b94c76d7c6e125ecbbc3fd729d2ce325c0e992da65e2a6373f414eec9ab026c9",
+        "translationSha256": "28562a455d3111c93844199c638caf8b7f805ae98d72de1a83d53470d2780b4e",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {
@@ -690,7 +690,7 @@
       {
         "path": "preface.md",
         "sourceSha256": "9723e0a048f70f52a8c371ccdeb90b2dc6e00e2fca7cacac96ac9abf5d8ebb22",
-        "translationSha256": "9b498f9cd2f78e6e144455cd3b6b8759485f5f0c78d78b251b5f7f058f81a6c9",
+        "translationSha256": "e06a09b879d3b7aac9a03e5fe0ffeee5dad48a60958dd413f882cefaa65a4fd1",
         "status": "STRUCTURE_PASS",
         "errors": [],
         "paragraphs": {

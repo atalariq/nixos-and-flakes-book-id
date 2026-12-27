@@ -20,7 +20,7 @@ tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
   perintah, dan output, identik dengan sumber. Isi CSS beranda juga identik.
 - **PASS** identifier/perintah inline yang berbeda-beda tetap sama; tautan eksternal
   identik. Pengulangan identifier dan urutannya bisa berubah karena susunan kalimat
-  Indonesia. Satu kutipan prosa dalam backtick diterjemahkan (lihat deviasi).
+  Indonesia.
 - **PASS** semua anchor sumber dipertahankan dan tautan lokal beserta fragmennya valid.
 - **PASS** seluruh 48 entri navbar/sidebar valid di `/id/`; semua 44 halaman isi tercakup
   sidebar, ditambah beranda melalui navbar. Label tema, pencarian, prev/next, mode warna,
@@ -30,13 +30,13 @@ tercatat dalam [glosarium](TRANSLATION_GLOSSARY.md).
   atribusi, dan pemilih bahasa. Sebanyak 10.145 tautan/referensi aset diperiksa pada
   **semua** halaman EN/ZH/ID dan 404, tanpa target atau fragmen rusak.
 - **PASS** `pnpm run check`: Prettier dan typos. Pengecualian kamus Inggris hanya berlaku
-  bagi prosa ID, konfigurasi locale ID, laporan/glosarium terjemahan, dan satu literal
-  kutipan terjemahan di auditor. Pemeriksaan EN/ZH dan kode lainnya tetap aktif.
+  bagi prosa ID, konfigurasi locale ID, laporan/glosarium terjemahan. Pemeriksaan EN/ZH
+  dan kode lainnya tetap aktif.
 - **PASS** regresi: `git diff HEAD -- docs/en docs/zh` kosong; rute root dan `/zh/` tetap
   valid dalam audit render. Canonical dan bahasa EN/ZH mempertahankan perilaku sumber.
 - **PASS** HTTP preview: `/`, `/zh/`, `/id/`, dan bab Home Manager `/id/` merespons 200.
 
-Angka kebahasaan: **1.599/1.627 kalimat (98,28%) ≤25 kata**; **943/943 paragraf (100%)
+Angka kebahasaan: **1.598/1.627 kalimat (98,22%) ≤25 kata**; **943/943 paragraf (100%)
 ≤120 kata**. Metode: token paragraf Markdown termasuk list dan kutipan, tanpa code fence
 atau tabel; pemisahan kalimat dengan `Intl.Segmenter("id")`, kata dipisahkan whitespace.
 Judul rujukan ikut terhitung bila berbentuk paragraf; metrik ini bukan penilaian makna.
@@ -61,6 +61,20 @@ Perubahan EN/ZH diterapkan apa adanya, lalu padanan ID untuk
 Pemeriksaan format, audit pasangan, build produksi, dan audit render dijalankan ulang dan
 lulus. Uji HTTP preview tidak diulang; hasil di atas berasal dari pemeriksaan sebelumnya.
 
+## Revisi bahasa 2026-12-27
+
+Seluruh halaman dibaca ulang dengan Claude Code terhadap sumber `d15250a`; 16 halaman
+dikoreksi. Agen Claude terpisah membaca 41 halaman isi secara berpasangan dan mencatat 21
+temuan, tidak ada yang berat; semuanya sudah ditindaklanjuti. Ini review AI, bukan
+manusia. Audit pasangan, build produksi, dan audit render dijalankan ulang dan lulus.
+
+Kekeliruan sumber yang dibiarkan mengikuti aslinya:
+
+- `nixpkgs/callpackage.md`: `./hello.nix` seharusnya `./kernel.nix`.
+- `other-usage-of-flakes/outputs.md`: `nixosConfiguration` seharusnya
+  `nixosConfigurations`.
+- `development/intro.md`: kalimat tentang `nix profile` menyebut `nix develop`.
+
 ## Deviasi yang disengaja
 
 1. Heading diterjemahkan tetapi ID heading Inggris dipertahankan sebagai anchor eksplisit.
@@ -70,8 +84,9 @@ lulus. Uji HTTP preview tidak diulang; hasil di atas berasal dari pemeriksaan se
    dan navigasi memakai `/id/`. URL eksternal dan semua contoh kode tetap sama.
 3. Penanda prosa `TODO` menjadi “Belum dikerjakan”; WIP tetap ditandai sebagai pekerjaan
    yang belum selesai. Ini mempertahankan keadaan sumber, bukan menghilangkan halaman.
-4. Kutipan dokumentasi berformat backtick dalam bab pemodulan (“A list of modules…”)
-   diterjemahkan menjadi “Daftar modul…”. Ini kutipan prosa, bukan kode/perintah.
+4. Kutipan manual Nixpkgs dalam bab pemodulan (“A list of modules…”) tetap berbahasa
+   Inggris agar bisa dicari di manual. “Domestic mirror” diterjemahkan sebagai mirror
+   setempat dengan keterangan bahwa contohnya berada di Tiongkok.
 5. Atribusi terjemahan komunitas ditambahkan melalui footer locale, terpisah dari suara
    penulis. Klaim historis, versi dependensi, dan saran sumber tidak diperbarui.
 6. Hostname produksi terjemahan belum ditentukan. Canonical, `og:url`, dan URL JSON-LD ID
